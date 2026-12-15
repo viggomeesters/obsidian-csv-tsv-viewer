@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Quoted fields and delimiters in the source view take their colours from the theme (Obsidian's `--code-*` variables) instead of fixed colours, so they follow the theme and light/dark.
+
 ## 0.2.1 - 2026-11-16
 
 - Maintenance verification for Obsidian 1.15.1 on macOS desktop.
