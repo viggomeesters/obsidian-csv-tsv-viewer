@@ -3,8 +3,9 @@
   --csv-tsv-viewer-muted: var(--text-muted);
   --csv-tsv-viewer-code: var(--font-monospace);
   --csv-tsv-viewer-header: var(--background-secondary);
-  --csv-tsv-viewer-quoted: #e6d85c;
-  --csv-tsv-viewer-delimiter: #59c8ff;
+  /* Syntax colours come from the theme, like code blocks. */
+  --csv-tsv-viewer-quoted: var(--code-string);
+  --csv-tsv-viewer-delimiter: var(--code-operator);
   display: flex;
   flex-direction: column;
   height: 100%;
