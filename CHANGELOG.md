@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.2.2] - 2026-12-15
 
 - Quoted fields and delimiters in the source view take their colours from the theme (Obsidian's `--code-*` variables) instead of fixed colours, so they follow the theme and light/dark. Delimiters use the theme's punctuation colour, still bold.
 
