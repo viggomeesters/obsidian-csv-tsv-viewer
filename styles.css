@@ -5,7 +5,7 @@
   --csv-tsv-viewer-header: var(--background-secondary);
   /* Syntax colours come from the theme, like code blocks. */
   --csv-tsv-viewer-quoted: var(--code-string);
-  --csv-tsv-viewer-delimiter: var(--code-operator);
+  --csv-tsv-viewer-delimiter: var(--code-punctuation);
   display: flex;
   flex-direction: column;
   height: 100%;
