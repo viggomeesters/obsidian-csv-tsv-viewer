@@ -4,9 +4,7 @@
 
 ## Checks
 
-- [ ] `npm run build`
-- [ ] `npx tsc --noEmit`
-- [ ] `npm test`
+- [ ] `./scripts/check.sh`
 - [ ] Tested `.csv`
 - [ ] Tested `.tsv`
 
