@@ -19,6 +19,16 @@ After publishing a release, `./scripts/check.sh --release` (needs `gh`) verifies
 
 For manual testing, copy the repository into `.obsidian/plugins/csv-tsv-viewer/` in a test vault, reload the app, and open `.csv` and `.tsv` files.
 
+## Releasing
+
+Only the maintainer releases, after the version bump and the changelog section are merged to `main`. The script works from a clean clone of `main`, runs `./scripts/check.sh` as its gate, tags, publishes `main.js`, `manifest.json`, `styles.css` and `SHA256SUMS.txt`, and reads the release back with `./scripts/check.sh --release`.
+
+- Dry run (everything except the tag and the release): `./scripts/release-local.sh <version> --dry-run`
+- Release: `./scripts/release-local.sh <version>`
+- The release workflow in `.github/workflows` is not used while GitHub Actions is unavailable.
+
+A published release is never replaced; a fix gets a new version.
+
 ## Pull requests
 
 - Keep the plugin read-only.
