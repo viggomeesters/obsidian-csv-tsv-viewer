@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.3] - 2026-12-22
+
+- Security: update the bundled CSV parser (papaparse) to 5.7.2. Older versions took quadratic time on a quoted, single-column CSV ([GHSA-2m3w-6mh6-8j3w](https://github.com/advisories/GHSA-2m3w-6mh6-8j3w)), so opening such a file could freeze Obsidian. No change in how files are shown.
+
 ## [0.2.2] - 2026-12-15
 
 - Quoted fields and delimiters in the source view take their colours from the theme (Obsidian's `--code-*` variables) instead of fixed colours, so they follow the theme and light/dark. Delimiters use the theme's punctuation colour, still bold.

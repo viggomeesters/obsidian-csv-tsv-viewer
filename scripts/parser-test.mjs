@@ -74,5 +74,14 @@ for (const ignoreComments of [false, true]) {
   assert.deepEqual(leadingBlankRows.rows, [["a", "b"], ["c", "d"]]);
 }
 
+// GHSA-2m3w-6mh6-8j3w: a delimiter-free, quoted single-column file took quadratic
+// time in papaparse < 5.7.1 (about 7 s for these 320,000 rows; well under 1 s now).
+const quotedColumn = Array.from({ length: 320000 }, (_, index) => `"v${index}"`).join("\n");
+const quotedStart = performance.now();
+const quotedResult = parseTable(quotedColumn, "csv");
+const quotedMs = performance.now() - quotedStart;
+assert.equal(quotedResult.dataRowCount, 320000);
+assert.ok(quotedMs < 3000, `quoted single-column parse took ${Math.round(quotedMs)} ms`);
+
 fs.rmSync(new URL("../.tmp-parser-test.mjs", import.meta.url));
 console.log("CSV TSV parser fixture tests passed.");
