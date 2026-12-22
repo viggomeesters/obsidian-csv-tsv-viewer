@@ -1,6 +1,6 @@
 {
   "name": "obsidian-csv-tsv-viewer",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Read-only CSV and TSV table viewer.",
   "license": "MIT",
   "author": "Viggo Meesters",
@@ -20,7 +20,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "papaparse": "^5.5.3"
+    "papaparse": "^5.7.2"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
